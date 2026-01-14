@@ -25,8 +25,8 @@ HWLink allows players to verify their Discord accounts in your Horizon World, en
 ```
 ┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
 │  Discord Bot    │     │  Your World     │     │  Player         │
-│  (/hwl link)    │────▶│  (HWLinkServer) │◀────│  (HWLink UI)    │
-│                 │     │                 │     │                 │
+│  (/hwl link)    │     │  (HWLinkServer) │     │  (HWLink UI)    │
+│                 │  >  │                 │  >  │                 │
 │  Generates      │     │  Validates      │     │  Enters         │
 │  6-char code    │     │  code offline   │     │  code           │
 └─────────────────┘     └─────────────────┘     └─────────────────┘
