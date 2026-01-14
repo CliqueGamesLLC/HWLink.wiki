@@ -46,8 +46,6 @@ The Asset Pool Gizmo is **required** for multi-player support. Without it, only 
 3. Name it: `HWLinkUI_Template`
 4. The asset appears in your **Asset Library**
 
-> **Note:** It's "Create Asset", not "Create Asset Template"
-
 ---
 
 ### 3. Add Asset Pool Gizmo
