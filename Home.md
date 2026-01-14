@@ -4,6 +4,8 @@
 
 HWLink allows players to verify their Discord accounts in your Horizon World, enabling exclusive benefits, rewards, and community integration. Includes a modern, customizable UI with smooth animations and extensive theming options.
 
+🌐 **[Website](https://www.hwlink.io/)** | 💬 **[Discord Support](https://discord.gg/JFdk7EQt7D)** | 🤖 **[Invite Bot](https://discord.com/oauth2/authorize?client_id=1436038717205909705&permissions=1126037346307072&integration_type=0&scope=bot+applications.commands)**
+
 ---
 
 ## Quick Links
@@ -21,16 +23,6 @@ HWLink allows players to verify their Discord accounts in your Horizon World, en
 ---
 
 ## How It Works
-
-```
-┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
-│  Discord Bot    │     │  Your World     │     │  Player         │
-│  (/hwl link)    │     │  (HWLinkServer) │     │  (HWLink UI)    │
-│                 │  >  │                 │  >  │                 │
-│  Generates      │     │  Validates      │     │  Enters         │
-│  6-char code    │     │  code offline   │     │  code           │
-└─────────────────┘     └─────────────────┘     └─────────────────┘
-```
 
 1. **Player** runs `/hwl link` in Discord and enters their exact Horizon username
 2. **Bot** sends them a 6-character verification code via DM
@@ -55,7 +47,9 @@ HWLink allows players to verify their Discord accounts in your Horizon World, en
 
 - Meta Horizon Worlds Desktop Editor
 - A Discord server with admin permissions
-- The HWLink Discord bot ([invite link](https://hwlink.io/invite))
+- The HWLink Discord bot
+
+**[👉 Invite the Bot Now](https://discord.com/oauth2/authorize?client_id=1436038717205909705&permissions=1126037346307072&integration_type=0&scope=bot+applications.commands)**
 
 ---
 
@@ -64,3 +58,11 @@ HWLink allows players to verify their Discord accounts in your Horizon World, en
 Special thanks to:
 - **The-Bake** ([@The_Bake_VR](https://instagram.com/The_Bake_VR)) - For identifying multi-player issues
 - **Meta.Jesus** ([Illuminated Studios](https://illuminatedstudios.io/)) - For implementation feedback
+
+---
+
+## Support
+
+- 🌐 [Website](https://www.hwlink.io/)
+- 💬 [Discord Support Server](https://discord.gg/JFdk7EQt7D)
+- 🐛 [Report Issues](https://github.com/CliqueGamesLLC/HWLink/issues)

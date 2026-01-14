@@ -7,7 +7,7 @@ Complete guide to configuring the HWLink Discord bot.
 ## 1. Invite the Bot
 
 Use this link to add the bot to your server:
-**[https://hwlink.io/invite](https://hwlink.io/invite)**
+**[https://discord.com/oauth2/authorize?client_id=1436038717205909705&permissions=1126037346307072&integration_type=0&scope=bot+applications.commands](https://discord.com/oauth2/authorize?client_id=1436038717205909705&permissions=1126037346307072&integration_type=0&scope=bot+applications.commands)**
 
 - Accept the requested scopes (bot, applications.commands)
 - The bot should appear online in your server
