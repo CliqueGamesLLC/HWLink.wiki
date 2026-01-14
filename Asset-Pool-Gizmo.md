@@ -13,7 +13,7 @@ The Asset Pool Gizmo is **required** for multi-player support. Without it, only 
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    Asset Pool Gizmo                      │
+│                    Asset Pool Gizmo                     │
 │  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐ │
 │  │ Panel 1  │  │ Panel 2  │  │ Panel 3  │  │ Panel 4  │ │
 │  │ Player A │  │ Player B │  │ Player C │  │ Player D │ │
